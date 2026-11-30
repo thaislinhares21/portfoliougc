@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thais Linhares | Valores UGC</title>
-<meta name="robots" content="noindex, nofollow">
+<title>Thais Linhares | Portfólio UGC</title>
 <meta name="description" content="Thais Linhares, UGC Creator em Porto Velho. Vídeos de review e problema x solução para marcas de bem-estar, fitness e tech que querem transformar atenção em vendas.">
 <meta name="theme-color" content="#2f211a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,9 +33,8 @@
   --corpo:"Nunito",system-ui,sans-serif;
   --mao:"Caveat",cursive;
   /* alturas das barras fixas do topo */
-  --bf:42px; --topo:64px; --explore:38px;
+  --bf:0px; --topo:64px; --explore:38px;
 }
-html.sem-bf{--bf:0px}
 @media (max-width:900px){:root{--topo:60px;--explore:36px}}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-padding-top:calc(var(--bf) + var(--topo) + var(--explore) + 12px);-webkit-text-size-adjust:100%}
@@ -69,18 +67,6 @@ button{font:inherit}
 .botao-link:hover{color:var(--terracota-txt)}
 
 /* =========================================================
-   BARRA DA BLACK FRIDAY (contagem)
-   ========================================================= */
-.barra-bf{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--bf);display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,22px);padding:0 12px;background:#120c09;color:#fff;font-family:var(--titulo);font-size:.88rem;font-weight:600;white-space:nowrap;overflow:hidden}
-html.sem-bf .barra-bf{display:none}
-.bf-selo{background:var(--terracota);padding:3px 10px;border-radius:6px;text-transform:uppercase;letter-spacing:.08em;font-size:.74rem}
-.bf-dias b{color:var(--coral-claro);font-size:1.05rem}
-.bf-cta{color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.4);padding:4px 12px;border-radius:8px;transition:background .2s ease}
-.bf-cta:hover{background:rgba(255,255,255,.12)}
-.barra-bf :focus-visible{outline-color:var(--coral-claro)}
-@media (max-width:520px){.bf-selo{display:none}.barra-bf{font-size:.8rem;gap:10px}}
-
-/* =========================================================
    MENU FIXO (duas linhas)
    ========================================================= */
 .topo{position:fixed;top:var(--bf);left:0;right:0;z-index:55;background:var(--tinta);color:#f6e6d6;box-shadow:0 10px 24px -18px rgba(0,0,0,.6)}
@@ -91,7 +77,7 @@ html.sem-bf .barra-bf{display:none}
 .menu ul{display:flex;gap:clamp(14px,1.8vw,26px);list-style:none;margin:0;padding:0}
 .menu a{text-decoration:none;font-weight:600;font-size:.95rem;opacity:.9;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .2s ease,opacity .2s ease;white-space:nowrap}
 .menu a:hover{opacity:1;border-color:var(--coral-claro)}
-.menu .link-bf{color:var(--coral-claro)}
+.menu .link-destaque{color:var(--coral-claro)}
 .trabalhe{background:var(--terracota);color:#fff;text-decoration:none;font-family:var(--titulo);font-weight:600;font-size:.9rem;padding:9px 18px;border-radius:10px;white-space:nowrap}
 .trabalhe:hover{background:var(--terracota-txt)}
 .topo-explore{height:var(--explore);display:flex;align-items:center;gap:20px;padding:0 max(16px,calc((100% - 1320px) / 2));border-top:1px solid rgba(255,255,255,.1);font-size:.86rem;overflow-x:auto;scrollbar-width:none}
@@ -241,7 +227,7 @@ html.sem-bf .barra-bf{display:none}
 .card-video:hover{transform:translateY(-4px);opacity:1}
 .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,250,244,.92);display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.5);transition:transform .25s ease}
 .play::before{content:"";border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent var(--terracota);margin-left:5px}
-.card-video:hover .play,.mini-video:hover .play,.trabalho a:hover .play{transform:scale(1.08)}
+.card-video:hover .play,.trabalho a:hover .play{transform:scale(1.08)}
 .card-video .marca-card{position:absolute;left:10px;bottom:10px;background:rgba(255,250,244,.92);font-family:var(--titulo);font-weight:600;font-size:.78rem;padding:4px 10px;border-radius:8px}
 .setas{display:flex;align-items:center;gap:10px;margin-top:6px}
 .seta{width:46px;height:46px;border-radius:12px;border:1px solid var(--linha);background:var(--papel);cursor:pointer;display:grid;place-items:center;color:var(--tinta);box-shadow:var(--sombra-leve)}
@@ -251,28 +237,6 @@ html.sem-bf .barra-bf{display:none}
 .pontos button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:rgba(47,33,26,.25);cursor:pointer;transition:width .25s ease,background .25s ease}
 .pontos button[aria-current="true"]{width:26px;border-radius:6px;background:var(--terracota)}
 @media (max-width:900px){.destaques-grade{grid-template-columns:1fr}}
-
-/* =========================================================
-   BLACK FRIDAY (funil)
-   ========================================================= */
-.bf-grade{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(30px,5vw,60px);align-items:start}
-.chamada-bf{margin-top:12px}
-.bf-exemplo{display:flex;gap:16px;align-items:center;margin-top:28px;background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:12px;max-width:440px;box-shadow:var(--sombra-leve)}
-.bf-exemplo .mini-video{flex:0 0 120px}
-.bf-exemplo strong{display:block;font-family:var(--titulo);font-weight:700;font-size:1.05rem;line-height:1.2;margin:4px 0}
-.bf-exemplo p{margin:0;font-size:.9rem;color:var(--tinta-suave)}
-.funil{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.etapa{background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
-.etapa-num{font-family:var(--titulo);font-weight:800;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--terracota-txt)}
-.etapa h3{font-size:1.35rem;font-weight:800;text-transform:uppercase}
-.etapa p{margin:0;font-size:.92rem;color:var(--tinta-suave)}
-.etapa-videos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto;padding-top:4px}
-.mini-video{position:relative;display:block;border-radius:10px;overflow:hidden;text-decoration:none}
-.mini-video .play{width:40px;height:40px;margin:-20px 0 0 -20px}
-.mini-video .play::before{border-width:7px 0 7px 12px;margin-left:3px}
-.mini-video .legenda{position:absolute;left:6px;right:6px;bottom:6px;background:rgba(255,250,244,.92);font-size:.7rem;font-weight:700;padding:3px 6px;border-radius:6px;line-height:1.2;text-align:center}
-@media (max-width:1000px){.bf-grade{grid-template-columns:1fr}}
-@media (max-width:700px){.funil{grid-template-columns:1fr}.etapa-videos{max-width:340px}}
 
 /* =========================================================
    4. TRABALHOS POR NICHO
@@ -443,16 +407,10 @@ html.sem-bf .barra-bf{display:none}
   .trilho-faixa ul[aria-hidden="true"]{display:none}
 }
 </style>
+<meta name="robots" content="noindex, nofollow">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-
-<!-- ===================== CONTAGEM PARA A BLACK FRIDAY (data no script, em BLACK_FRIDAY) ===================== -->
-<div class="barra-bf" role="region" aria-label="Contagem para a Black Friday">
-  <span class="bf-selo">Black Friday</span>
-  <span class="bf-dias" id="bf-dias">Faltam <b>00</b> dias</span>
-  <a class="bf-cta" href="#contato">Garantir minha vaga →</a>
-</div>
 
 <!-- ===================== MENU ===================== -->
 <header class="topo">
@@ -462,7 +420,6 @@ html.sem-bf .barra-bf{display:none}
       <ul>
         <li><a href="#sobre">Sobre mim</a></li>
         <li><a href="#destaques">Destaques</a></li>
-        <li><a href="#black-friday" class="link-bf">Black Friday</a></li>
         <li><a href="#trabalhos">Trabalhos</a></li>
         <li><a href="#servicos">Serviços</a></li>
         <li><a href="#numeros">Números</a></li>
@@ -495,10 +452,10 @@ html.sem-bf .barra-bf{display:none}
         <!-- busca decorativa: as frases que aparecem digitando ficam no array BUSCAS no script -->
         <div class="spotlight" aria-hidden="true">
           <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-          <span><span id="busca-texto">vídeos que vendem na Black Friday</span><span class="cursor"></span></span>
+          <span><span id="busca-texto">review sincero do seu produto</span><span class="cursor"></span></span>
         </div>
         <h1 id="titulo-capa">Sua marca chama <em>atenção</em>. Meu vídeo transforma em <em>venda</em>.</h1>
-        <p class="frase">Crio vídeos de <strong>review</strong> e <strong>problema x solução</strong> para marcas de bem-estar, fitness e tech que querem transformar atenção em vendas, especialmente na Black Friday.</p>
+        <p class="frase">Crio vídeos de <strong>review</strong> e <strong>problema x solução</strong> para marcas de bem-estar, fitness e tech que querem transformar atenção em vendas.</p>
         <div class="botoes">
           <a class="botao botao-primario" href="#destaques">Ver conteúdos que vendem</a>
           <a class="botao botao-link" href="#contato">Falar comigo</a>
@@ -610,28 +567,6 @@ html.sem-bf .barra-bf{display:none}
           <div class="pontos" id="pontos"></div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== BLACK FRIDAY (funil) ===================== -->
-<section class="janela" id="black-friday" aria-labelledby="titulo-bf">
-  <div class="barra" aria-hidden="true">
-    <span class="semaforo"><i></i><i></i><i></i></span>
-    <span class="endereco"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>conteúdo ugc pra vender mais na black friday</span></span>
-    <span></span>
-  </div>
-  <div class="conteudo">
-    <div class="bf-grade">
-      <div class="revelar">
-        <span class="etiqueta-secao">Black Friday</span>
-        <h2 class="titulo-secao" id="titulo-bf">Sua Black Friday, <em>do scroll ao carrinho.</em></h2>
-        <p class="intro">Na Black Friday todo mundo disputa a mesma atenção. Eu crio um vídeo pra cada momento da compra: um que faz parar, um que faz desejar e um que faz clicar em comprar.</p>
-        <a class="botao botao-primario chamada-bf" href="#servicos">Ver serviços →</a>
-        <div class="bf-exemplo" id="bf-exemplo"></div>
-      </div>
-      <!-- as etapas e os vídeos de cada uma vêm do array FUNIL no script -->
-      <div class="funil revelar" id="funil"></div>
     </div>
   </div>
 </section>
@@ -850,6 +785,11 @@ html.sem-bf .barra-bf{display:none}
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="/js/supabase-config.js"></script>
 <script src="/js/tracking.js"></script>
+
+<!-- EmailJS: manda um e-mail pra Thais toda vez que alguém envia o formulário de contato
+     (além de salvar no painel, via tracking.js acima). Conta em dashboard.emailjs.com. -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>emailjs.init({ publicKey: "_6KEXBOz6LX_mPJwd" });</script>
 <script>
 /* =========================================================
    DADOS DO PORTFÓLIO: edite só aqui, sem mexer no HTML.
@@ -858,11 +798,8 @@ html.sem-bf .barra-bf{display:none}
 // Se for usar o Formspree, cole o endereço aqui. Exemplo: "https://formspree.io/f/abcdefgh"
 const FORM_ENDPOINT = "";
 
-// Black Friday: a barra do topo conta os dias até "data" e some sozinha a partir de "fim".
-const BLACK_FRIDAY = { data: "2026-11-27T00:00:00", fim: "2026-12-01T00:00:00" };
-
 // Frases que aparecem digitando na busca da capa
-const BUSCAS = ["vídeos que vendem na Black Friday", "review sincero do seu produto", "problema x solução que converte", "UGC Creator em Porto Velho"];
+const BUSCAS = ["review sincero do seu produto", "problema x solução que converte", "UGC Creator em Porto Velho"];
 
 // Marcas (dock da capa)
 const MARCAS = [
@@ -902,16 +839,6 @@ const DESTAQUES = [
   { estrategia: "Look do dia", objetivo: "pra mostrar caimento e inspirar", titulo: "Um look pro café da tarde", contexto: "Montando o look com peças da Iôla Ateliê.", marca: "Iôla Ateliê", link: "https://vimeo.com/1239984449", capa: "https://i.vimeocdn.com/video/2217685747-b20b00d9b15d75bb22919e482f9b52c63fef38bfd915299307787a53d3f916fa-d_640?region=us" }
 ];
 
-// Funil da Black Friday: cada etapa mostra vídeos da lista TRABALHOS (coloque o link do Vimeo).
-// Vídeo de exemplo que aparece na seção Black Friday, embaixo do botão
-const BF_EXEMPLO = { titulo: "Uma roupa de cama nova muda tudo", texto: "Um exemplo que eu gravei de como o seu produto pode aparecer na Black Friday.", link: "https://vimeo.com/1240482839", capa: "https://i.vimeocdn.com/video/2218292115-dd5ea82d45648285d3af18e9fbe6b5c9d935d1bd238f760d459de92ef9ca9f11-d_640?region=us" };
-
-const FUNIL = [
-  { etapa: "Atenção",  texto: "Ganchos que fazem parar o scroll e conhecer a marca.",            videos: ["https://vimeo.com/1221149289", "https://vimeo.com/1239988665"] },
-  { etapa: "Desejo",   texto: "O produto em uso de verdade, do jeito que dá vontade de ter.",    videos: ["https://vimeo.com/1214985704", "https://vimeo.com/1201522561"] },
-  { etapa: "Carrinho", texto: "Confiança e um empurrãozinho pra fechar a compra.",               videos: ["https://vimeo.com/1243005772", "https://vimeo.com/1201524699"] }
-];
-
 // Nichos dos botões de filtro (e da linha "Explore" do menu)
 const NICHOS = ["beleza", "moda", "comida", "bem-estar", "pet", "tech", "casa e decor", "maternidade"];
 
@@ -943,7 +870,7 @@ const TRABALHOS = [
   { nicho: "tech",         titulo: "Despesas da empresa sem dor de cabeça", marca: "VExpenses",     formato: "Reels 9:16",   link: "https://vimeo.com/1240018330", capa: "https://i.vimeocdn.com/video/2217723138-16f90f4092e06fb7ae9ef6d7a0575c2ba8aaefa9cb2dae818d5c7a9ce0f4b4f4-d_640?region=us" },
   { nicho: "tech",         titulo: "Pra quem anuncia e vive trocando público", marca: "CreHub",     formato: "Reels 9:16",   link: "https://vimeo.com/1201521072", capa: "https://i.vimeocdn.com/video/2168882245-099bbbc9259e50cabf1984d36d3f6511bbef58f695ff08702520027577cd8537-d_640?region=us" },
   { nicho: "bem-estar",    titulo: "Cuidado com o cabelo de dentro pra fora", marca: "Authentic Nutri", formato: "Reels 9:16", link: "https://vimeo.com/1240018335", capa: "https://i.vimeocdn.com/video/2217722957-ffcbd686291d6fa81b34cdb6f571f8e3be3c4d476eaad70880cc2d0a5238ca5f-d_640?region=us" },
-  { nicho: "beleza",       titulo: "As ofertas da Soliv na Black Friday", marca: "Soliv",         formato: "Reels 9:16",   link: "https://vimeo.com/1243005772", capa: "https://i.vimeocdn.com/video/2221407733-fbaa04429a9477d94dc204a243c2ef22ec06e764a27989fdf0f2ea633f306f08-d_640?region=us" },
+  { nicho: "beleza",       titulo: "As ofertas da Soliv",                 marca: "Soliv",         formato: "Reels 9:16",   link: "https://vimeo.com/1243005772", capa: "https://i.vimeocdn.com/video/2221407733-fbaa04429a9477d94dc204a243c2ef22ec06e764a27989fdf0f2ea633f306f08-d_640?region=us" },
   { nicho: "beleza",       titulo: "Finalização com sérum capilar",       marca: "Soliv",         formato: "Reels 9:16",   link: "https://vimeo.com/1240018333", capa: "https://i.vimeocdn.com/video/2217723094-9e375b05794064047de9d1348ccb677db83b1f501ca9939d8cbe62d8431f25f3-d_640?region=us" }
 ];
 
@@ -1034,16 +961,6 @@ const ICONES_SELO = [
   '<svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>'
 ];
 
-/* ---------- Black Friday: contagem ---------- */
-(function contagemBF() {
-  const agora = new Date(), data = new Date(BLACK_FRIDAY.data), fim = new Date(BLACK_FRIDAY.fim);
-  if (agora >= fim) { document.documentElement.classList.add("sem-bf"); return; }
-  const el = $("#bf-dias");
-  if (agora >= data) { el.innerHTML = "<b>É agora!</b> Black Friday no ar"; return; }
-  const dias = Math.ceil((data - agora) / 86400000);
-  el.innerHTML = dias === 1 ? "Falta <b>1</b> dia" : `Faltam <b>${String(dias).padStart(2, "0")}</b> dias`;
-})();
-
 /* ---------- busca da capa digitando ---------- */
 (function busca() {
   const el = $("#busca-texto");
@@ -1121,30 +1038,6 @@ $("#seta-prox").addEventListener("click", () => irPara(atual + 1));
 pontos.forEach((p, n) => p.addEventListener("click", () => irPara(n)));
 cards.forEach((c, n) => c.addEventListener("focus", () => mostrarInfo(n)));
 mostrarInfo(0);
-
-/* ---------- funil da Black Friday ---------- */
-/* ---------- vídeo de exemplo da Black Friday ---------- */
-$("#bf-exemplo").innerHTML = `
-  <a class="mini-video" href="${esc(BF_EXEMPLO.link)}" aria-label="Assistir: ${esc(BF_EXEMPLO.titulo)}">
-    <div class="midia r916"><img src="${esc(BF_EXEMPLO.capa)}" alt="" loading="lazy"></div>
-    <span class="play" aria-hidden="true"></span>
-  </a>
-  <div><span class="etapa-num">exemplo pra Black Friday</span><strong>${esc(BF_EXEMPLO.titulo)}</strong><p>${esc(BF_EXEMPLO.texto)}</p></div>`;
-
-$("#funil").innerHTML = FUNIL.map((e, i) => `
-  <div class="etapa">
-    <span class="etapa-num">etapa ${i + 1}</span>
-    <h3>${esc(e.etapa)}</h3>
-    <p>${esc(e.texto)}</p>
-    <div class="etapa-videos">${e.videos.map((link) => {
-      const t = TRABALHOS.find((x) => x.link === link) || { titulo: "Vídeo", capa: "", marca: "" };
-      return `<a class="mini-video" href="${esc(link)}" aria-label="Assistir: ${esc(t.titulo)}">
-        <div class="midia r916">${t.capa ? `<img src="${esc(t.capa)}" alt="" loading="lazy">` : ""}</div>
-        <span class="play" aria-hidden="true"></span>
-        <span class="legenda">${esc(t.marca)}</span>
-      </a>`;
-    }).join("")}</div>
-  </div>`).join("");
 
 /* ---------- trabalhos por nicho ---------- */
 const filtros = $("#filtros");
@@ -1228,7 +1121,7 @@ if (location.pathname.includes("/valores") || new URLSearchParams(location.searc
   $("#valores-extras").innerHTML = VALORES.extras.map((v) => `<li><span>${esc(v.titulo)}</span><strong>${esc(v.preco)}</strong></li>`).join("");
   $("#valores").hidden = false;
   const li = document.createElement("li");
-  li.innerHTML = '<a href="#valores" class="link-bf">Valores</a>';
+  li.innerHTML = '<a href="#valores" class="link-destaque">Valores</a>';
   $('#menu a[href="#servicos"]').parentElement.after(li);
 }
 
@@ -1319,12 +1212,26 @@ function enviar(form, origem) {
   dados.append("origem", origem);
   fetch(FORM_ENDPOINT, { method: "POST", body: dados, headers: { Accept: "application/json" } }).catch(() => {});
 }
+
+// Manda e-mail de notificação pra Thais via EmailJS (service/template em dashboard.emailjs.com)
+function enviarEmailNotificacao(lead) {
+  if (!window.emailjs) return;
+  emailjs.send("service_ts4zv7w", "template_wkkq6zi", {
+    name: lead.name || "Sem nome",
+    email: lead.email || "",
+    phone: lead.phone || "",
+    brand: lead.brand || "",
+    message: lead.message || "(sem mensagem, veio do pop-up do mídia kit)",
+  }).catch((erro) => console.warn("Falha ao enviar notificação por e-mail:", erro));
+}
 const formContato = $("#form-contato");
 formContato.addEventListener("submit", (e) => {
   e.preventDefault();
   if (!validar(formContato)) return;
   enviar(formContato, "contato");
-  rastrear("lead", { name: formContato.nome.value.trim(), email: formContato.email.value.trim(), phone: formContato.whatsapp.value.trim() || null, brand: formContato.marca.value.trim() || null, message: formContato.mensagem.value.trim(), source: "contact" });
+  const leadContato = { name: formContato.nome.value.trim(), email: formContato.email.value.trim(), phone: formContato.whatsapp.value.trim() || null, brand: formContato.marca.value.trim() || null, message: formContato.mensagem.value.trim(), source: "contact" };
+  rastrear("lead", leadContato);
+  enviarEmailNotificacao(leadContato);
   rastrear("buttonClick", "contact_form_submit");
   const nome = formContato.nome.value.trim().split(" ")[0];
   formContato.hidden = true;
@@ -1368,7 +1275,9 @@ formKit.addEventListener("submit", (e) => {
   e.preventDefault();
   if (!validar(formKit)) return;
   enviar(formKit, "midia-kit");
-  rastrear("lead", { name: formKit.nome.value.trim(), email: formKit.email.value.trim(), source: "popup" });
+  const leadKit = { name: formKit.nome.value.trim(), email: formKit.email.value.trim(), source: "popup" };
+  rastrear("lead", leadKit);
+  enviarEmailNotificacao(leadKit);
   rastrear("buttonClick", "popup_form_submit");
   $("#kit-corpo").hidden = true;
   $("#kit-ok").classList.add("visivel");
